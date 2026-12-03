@@ -1,0 +1,20 @@
+Foto UMKM disimpan di folder ini. Nama file harus PERSIS sama (huruf kecil, .jpg).
+Kalau sebuah foto belum ada, website otomatis menampilkan ilustrasi.
+
+  bakso-lava.jpg               -> Bakso Lava Wijaya
+  ayyubi.jpg                   -> Batagor & Bakso Bakar Ayyubi
+  cerita-cireng.jpg            -> Cerita Cireng
+  mie-balap-alfath.jpg         -> Mie Balap Al-Fath
+  matchaboy.jpg                -> MatchaBoy
+  es-teh-jumbo.jpg             -> Es Teh Jumbo
+  al-madani.jpg                -> Al Madani Juara Cemilan
+  boba-tea.jpg                 -> Boba Tea
+  siomay-zakiyah.jpg           -> Siomay & Batagor Bandung Zakiyah
+  pisang-bunda.jpg             -> Lapak Pisang Bunda
+  risol-medan.jpg              -> Risol Medan.id
+  king-dimsum.jpg              -> King Dimsum
+  laila-jus.jpg                -> Laila Jus
+  cireng-lava.jpg              -> Cireng Ayam Pedes LAVA
+  piscok-76.jpg                -> Piscok Lumer 76
+
+Belum ada fotonya: bakso-lava.jpg, ayyubi.jpg, cerita-cireng.jpg, mie-balap-alfath.jpg, matchaboy.jpg, es-teh-jumbo.jpg
