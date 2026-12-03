@@ -5,6 +5,6 @@
    JANGAN pernah memasang kunci "service_role" / "secret" di sini.
    Selama kosong, website berjalan dalam mode demo (ulasan hanya tersimpan di browser). */
 window.CC_CONFIG = {
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: ''
+  SUPABASE_URL: 'https://rtkzcpfsmyxqdoyxfbkc.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_wmqswZgsNBeJSmnDOD110w_jm6F5GWU'
 };
